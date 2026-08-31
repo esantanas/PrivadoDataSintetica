@@ -1,0 +1,20 @@
+{
+    "name": "pulso_ciudadano",
+    "task_type": "binclass",
+    "header": "infer",
+    "column_names": null,
+    "num_col_idx": [
+        0
+    ],
+    "cat_col_idx": [
+        1,
+        2,
+        3
+    ],
+    "target_col_idx": [
+        4
+    ],
+    "file_type": "csv",
+    "data_path": "data/pulso_ciudadano/original.csv",
+    "test_path": null
+}

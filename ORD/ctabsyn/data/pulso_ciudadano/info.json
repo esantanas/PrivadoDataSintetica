@@ -1,0 +1,25 @@
+{
+    "name": "pulso_ciudadano",
+    "task_type": "binclass",
+    "n_classes": 2,
+    "num_col_idx": [
+        0
+    ],
+    "cat_col_idx": [
+        1,
+        2,
+        3
+    ],
+    "target_col_idx": [
+        4
+    ],
+    "column_names": [
+        "EDAD",
+        "SEXO",
+        "REGION",
+        "P8",
+        "target"
+    ],
+    "train_num": 105516,
+    "test_num": 13029
+}
